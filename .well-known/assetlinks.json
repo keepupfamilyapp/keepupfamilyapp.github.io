@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.keepupfamilyapp.keepup",
+    "sha256_cert_fingerprints": ["6F:EA:C7:08:C0:79:28:35:8F:3B:B1:97:48:09:40:C5:0A:1E:23:86:D9:03:EA:B4:C2:5F:6F:30:12:EE:74:60"]
+  }
+}]
